@@ -1,0 +1,9 @@
+section {
+    display: inline;
+    height: 200px;
+    width: 200px;
+}
+
+span {
+    display: block;
+}

@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.con {
+    background-color: #e2b82c;
+    width: 330px;
+    border: 2px solid #000000;
+    padding: 13px;
+    border-radius: 10px;
+    position: relative;
+    top: 3px;
+}
+
+.con1 {
+    position: absolute;
+    top: 3px;
+    left: 350px;
+
+}
+
+img {
+    border-radius: 10px;
+}
+
+.discount {
+    padding: 5px;
+    background-color: #48ce13;
+    width: fit-content;
+    border-radius: 5px;
+    position: relative;
+    bottom: 300px;
+    left: 250px;
+
+
+
+}
+
+.title {
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    padding: 10px;
+    text-align: center;
+}
+
+.span {
+    font-size: 15px;
+    font-weight: bold;
+
+}
+
+.price {
+    color: green;
+    font-weight: 800;
+}
+
+s {
+    color: red;
+}
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #302d2d;
+    color: #ffffff;
+    font-size: 20px;
+    border-radius: 15px;
+    border: 2px solid #ffffff;
+}
+
+.btn:hover {
+    background-color: red;
+    color: #000000;
+    cursor: pointer;
+    border: 2px dotted #000000;
+}
+
+.mainb {
+    position: relative;
+}
+
+.box1 {
+    width: 200px;
+    height: 200px;
+    background-color: #48ce13;
+    position: absolute;
+}
+
+.box2 {
+    width: 150px;
+    height: 150px;
+    background-color: yellow;
+    position: absolute;
+    z-index: 1;
+}
+
+.box3 {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    position: absolute;
+    z-index: 1;
+}

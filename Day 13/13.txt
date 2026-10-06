@@ -1,0 +1,3 @@
+Javascript:- Js is a high level dynamic programing language primary used to create interactive and dynamicconatnt on web pages
+Es5 and see6 intorduced major fetaure like strick mode, arror ,xlasses and promises
+Today:-

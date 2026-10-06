@@ -1,0 +1,18 @@
+condtiional statement in JS:
+i n js c.s. are used to make decision in aprogram .they execute diff. block of code based on condition .
+
+TYpe+
+if
+if else
+else if ladder
+nested if
+switch
+
+
+
+
+1. If ==> execute code only if condition is true.
+let age = 20;
+if (age >=18){
+    
+}
