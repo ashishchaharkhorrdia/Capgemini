@@ -1,0 +1,41 @@
+//^ Task on Conditional Statements
+
+1.Write a program to check whether a number is positive, negative, or zero.
+
+2.Write a program to check whether a number is even or odd.
+
+3.Write a program to check whether a person is eligible to vote based on age.
+
+4.Write a program to check whether a student has passed or failed based on marks.
+
+5.Write a program to check whether a number is greater than 100.
+
+6.Write a program to find the greater of two numbers.
+
+7.Write a program to find the smaller of two numbers.
+
+8.Write a program to check whether a person is eligible for a driving license based on age.
+
+9.Write a program to check whether a given year is a leap year.
+
+10.Write a program to check whether a student has distinction, first class, second class, or failed based on percentage.
+
+11.Write a program to check whether a number is divisible by 5.
+
+12.Write a program to check whether a person is eligible for a discount when the purchase amount is ₹5000 or more.
+
+13.Write a program to find the largest of three numbers.
+
+14.Write a program to check whether a given character is a vowel or consonant.
+
+15.Write a program to display the day name based on a number from 1 to 7.
+
+16.Write a program to display the month name based on a number from 1 to 12.
+
+17.Write a program to check whether a username and password are correct or incorrect.
+
+18.Write a program to check whether a person is eligible for a job based on age and qualification.
+
+19.Write a program to calculate electricity charges based on the number of units consumed using different charge ranges.
+
+20.Write a program to calculate a student's grade based on marks using if, else if, and else.
